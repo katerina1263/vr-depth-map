@@ -1,0 +1,26 @@
+{
+  "input": {
+    "file_name": "DepthMap_Test.dat"
+  },
+  "output": {
+    "file_name": "results/test.obj",
+    "format": "obj",
+    "image": "results/test.bmp",
+    "width": 1200,
+    "height": 960
+  },
+  "reflection_model": {
+    "name": "lambert",
+    "color": [0.085, 0.42, 0.68],
+    "ambient": 0.065,
+    "kd": 0.86
+  },
+  "light": {
+    "direction": [-0.65, 0.85, 1],
+    "intensity": 3.2
+  },
+  "camera": {
+    "position": [460, -200, 1100],
+    "target": [240, 200, 280]
+  }
+}

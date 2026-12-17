@@ -1,0 +1,28 @@
+{
+  "input": {
+    "file_name": "DepthMap_1.dat"
+  },
+  "output": {
+    "file_name": "results/DepthMap_1.ply",
+    "format": "ply",
+    "image": "results/cook_torrance.bmp",
+    "width": 1200,
+    "height": 960
+  },
+  "reflection_model": {
+    "name": "cook_torrance",
+    "color": [0.085, 0.42, 0.68],
+    "ambient": 0.065,
+    "kd": 0.86,
+    "roughness": 0.43,
+    "f0": 0.045
+  },
+  "light": {
+    "direction": [-0.65, 0.85, 1],
+    "intensity": 3.2
+  },
+  "camera": {
+    "position": [460, -200, 1100],
+    "target": [240, 200, 280]
+  }
+}
